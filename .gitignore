@@ -1,0 +1,19 @@
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Python
+__pycache__/
+.venv/
+
+# Local secrets
+.env
+
+# Downloaded programs. setup.py puts them outside this repository by default;
+# these lines cover the case where PATHB_TOOLS points to a folder in here.
+*.exe
+pathb-tools-171/
+tools/
+
+# results/ is published on purpose. Do not add it here.

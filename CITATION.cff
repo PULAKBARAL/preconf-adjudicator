@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "preconf-adjudicator: Path B Slashing Adjudicator and Gas Benchmark"
+version: "1.0"
+license: MIT
+abstract: >-
+  Solidity contract and gas benchmark for the paper "Countering Adversarial Sequencer Exploitation: An L1-Native Slashing Adjudicator for Cross-Rollup Pre-Confirmation Free Options". The contract checks a KZG non-membership proof (EIP-4844) and a Merkle non-membership proof on Ethereum L1, and slashes the bond of a sequencer that signed a pre-confirmation but left the swap out. Research code, not audited. Do not use with real funds.
+authors:
+  - family-names: "Baral"
+    given-names: "Pulak"
+    orcid: "https://orcid.org/0009-0007-6308-1441"
+    affiliation: "Dept. of IT, Institute of Engineering & Management, Kolkata, India"
+  - family-names: "Chowdhury"
+    given-names: "Aritra"
+    orcid: "https://orcid.org/0009-0000-5376-2779"
+    affiliation: "Dept. of CSE, Institute of Engineering & Management, Kolkata, India"
+  - family-names: "Saha"
+    given-names: "Kaustav"
+    orcid: "https://orcid.org/0009-0007-6701-8802"
+    affiliation: "Dept. of CSE, Institute of Engineering & Management, Kolkata, India"
+  - family-names: "Lin"
+    given-names: "Leo S. F."
+    orcid: "https://orcid.org/0000-0003-3684-5403"
+    affiliation: "Charles Sturt University, Canberra, Australia"
+  - family-names: "Das"
+    given-names: "Baisakhi"
+    orcid: "https://orcid.org/0000-0002-0702-5855"
+    affiliation: "Dept. of IT, Institute of Engineering & Management, Kolkata, India"
+keywords:
+  - "rollups"
+  - "pre-confirmations"
+  - "sequencer"
+  - "slashing"
+  - "KZG commitments"
+  - "EIP-4844"
+  - "Solidity"
+  - "gas benchmark"
