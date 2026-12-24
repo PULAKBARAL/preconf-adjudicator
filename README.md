@@ -167,7 +167,7 @@ This version **pushes with credit**. It sends each payment with only the 2,300-g
 
 Please cite the archived version:
 
-> P. Baral, A. Chowdhury, K. Saha, L. S. F. Lin, B. Das. *preconf-adjudicator: Path B Slashing Adjudicator and Gas Benchmark*, version 1.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.XXXXXXX
+> P. Baral, A. Chowdhury, K. Saha, L. S. F. Lin, B. Das. *preconf-adjudicator: Path B Slashing Adjudicator and Gas Benchmark*, version 1.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.25586029
 
 ```bibtex
 @misc{baral2026adjudicator,
@@ -175,7 +175,7 @@ Please cite the archived version:
   title        = {{preconf-adjudicator}: {Path B} Slashing Adjudicator and Gas Benchmark},
   howpublished = {Zenodo, version 1.0},
   year         = {2026},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25586029}
 }
 ```
 
